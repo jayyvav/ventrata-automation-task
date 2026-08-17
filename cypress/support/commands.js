@@ -32,9 +32,10 @@ Cypress.Commands.add('clickRandomTimeslot', () => {
 Cypress.Commands.add('fillInCheckoutDetails', () => {
   cy.get('[data-cy=firstName-input]').type('Cypress Test First Name')
   cy.get('[data-cy=lastName-input]').type('Cypress Test Last Name')
-  cy.selectDropdownOption()
   cy.get('[data-cy=state-input]').type('Cypress Test State')
+  
   cy.checkMandatoryCheckboxes()
+  cy.selectDropdownOption()
 })
 
 Cypress.Commands.add('fillInQuestionaire', () => {
