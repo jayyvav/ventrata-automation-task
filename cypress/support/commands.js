@@ -35,18 +35,18 @@ Cypress.Commands.add('fillInCheckoutDetails', () => {
   cy.get('[data-cy=state-input]').type('Cypress Test State')
 
   cy.checkMandatoryCheckboxes()
-  cy.selectDropdownOption()
+  cy.selectDropdownOption('Canada')
 })
 
 Cypress.Commands.add('fillInQuestionaire', () => {
   cy.get('textarea[data-cy*=textarea]').type('Cypress interview test text')
-  cy.selectDropdownOption()
+  cy.selectDropdownOption('one')
   cy.checkMandatoryCheckboxes()
 })
 
-Cypress.Commands.add('selectDropdownOption', () => {
+Cypress.Commands.add('selectDropdownOption', (text) => {
   cy.get('input[role=combobox]').filter('input[aria-required=true]').click()
-  cy.get('[data-cy*=select-option]').first().click()
+  cy.get('[data-cy*=select-option]').contains(text).click()
 })
 
 Cypress.Commands.add('selectTimeslotIfAvailable', () => {

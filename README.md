@@ -9,7 +9,7 @@ Clone the repository and run `npm install` inside.
 
 ### Details & recommendations
 
-Start localhost (eg. VSCode plugin) and replace `baseUrl` in `cypress.config.js`.
+Start localhost (eg. VSCode Live Server extension) and replace `baseUrl` in `cypress.config.js`.
 
 To run in browser, run `npm run open` or `npm run open:mobile` for a mobile viewport.
 To run headless, run `npm run headless:electron` or `npm run headless:mobile`. 
