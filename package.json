@@ -1,0 +1,14 @@
+{
+  "devDependencies": {
+    "@biomejs/biome": "2.5.8",
+    "cypress": "15.20.1"
+  },
+  "scripts": {
+    "open": "cypress open",
+    "open:mobile": "cypress open --config viewportWidth=375,viewportHeight=667",
+    "headless:chrome": "cypress run --browser chrome",
+    "headless:electron": "cypress run --browser electron",
+    "headless:mobile": "cypress run --config viewportWidth=375,viewportHeight=667",
+    "format": "npx @biomejs/biome format --write"
+  }
+}
