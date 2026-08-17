@@ -105,7 +105,7 @@ context('Ventrata interview - Round 2 - QA Automation task', () => {
     cy.intercept('POST', `${apiUrl}/orders/**/confirm`).as('checkoutSuccess')
 
     cy.fillInCheckoutDetails()
-    
+
     cy.get('span').contains('Confirm Order').click()
     cy.wait(['@orderLoad', '@updateOrder', '@checkoutSuccess'], {
       timeout: 90000,
